@@ -46,5 +46,8 @@
 | `references` | `string` |  |
 | `level` | `string` | `beginner`, `intermediate` or `advanced` |
 | `speakers` | `object` | `{ [user-id]: bool, ... }` with _[users document](#users) id of speakers to `true`_ |
+| `updateTimestamp` | `Date` | _update date_ |
+| `createTimestamp` | `Date` | _creation date_ |
+
 
 
