@@ -31,7 +31,7 @@
 | `deliberationDate` | `Date` | _only for type 'conference'_ |
 | `categories` | `array` | `[{ id: <string>, name: <string>, description: <string>}]` |
 | `formats` | `array` | `[{ id: <string>, name: <string>, description: <string>}]` |
-| `owner` | `string` |  _[users document](#/users/{uid}) id of the owner_ |
+| `owner` | `string` |  _[users document](#usersuid) id of the owner_ |
 | `updateTimestamp` | `Date` | _update date_ |
 | `createTimestamp` | `Date` | _creation date_ |
 
@@ -45,7 +45,7 @@
 | `abstract` | `string` |  |
 | `references` | `string` |  |
 | `level` | `string` | `beginner`, `intermediate` or `advanced` |
-| `speakers` | `object` | `{ [user-id]: bool, ... }` with _[users document](#/users/{uid}) id of speakers to `true`_ |
+| `speakers` | `object` | `{ [user-id]: bool, ... }` with _[users document](#usersuid) id of speakers to `true`_ |
 | `updateTimestamp` | `Date` | _update date_ |
 | `createTimestamp` | `Date` | _creation date_ |
 
