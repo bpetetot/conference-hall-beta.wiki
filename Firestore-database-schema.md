@@ -1,4 +1,4 @@
-### `/users`
+### `/users/{uid}`
 
 | name | type | description |
 | ---- | ---- | ---- |
@@ -15,7 +15,7 @@
 | `createTimestamp` | `Date` | _creation date_ |
 
 
-### `/events`
+### `/events/{id}`
 
 | name | type | description |
 | -----| ---- | ---- |
@@ -36,7 +36,7 @@
 | `createTimestamp` | `Date` | _creation date_ |
 
 
-### `/talks`
+### `/talks/{id}`
 
 | name | type | description |
 | -----| ---- | ---- |
