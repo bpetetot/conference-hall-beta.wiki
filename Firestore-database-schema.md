@@ -18,8 +18,8 @@
 
 ### `/users/{uid}/lastevents/{id}`
 
-> collection of last events consulted by a user
-> `/lastevents/{id}` is the [event id](#eventsid)
+> collection of last events consulted by a user <br />
+> `/lastevents/{id}` is the [event id](#eventsid) <br />
 > the document will contains stats of the user proposals about the event
 
 | name              | type     | description                                          |
@@ -53,7 +53,7 @@
 
 ### `/events/{id}/proposals/{id}`
 
-> collection of proposals of the event
+> collection of proposals of the event <br />
 > `/proposals/{id}` is the [talk id](#talksid)
 
 | name              | type     | description                                      |
