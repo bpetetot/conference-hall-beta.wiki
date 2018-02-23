@@ -13,6 +13,8 @@
 | `language`        | `string` |                              |
 | `phone`           | `string` |                              |
 | `bio`             | `string` |                              |
+| `twitter`         | `string` |                              |
+| `github`          | `string` |                              |
 | `updateTimestamp` | `Date`   | update date                  |
 | `createTimestamp` | `Date`   | creation date                |
 
@@ -27,6 +29,8 @@
 | `abstract`        | `string` |                                                                                                          |
 | `references`      | `string` |                                                                                                          |
 | `level`           | `string` | `beginner`, `intermediate` or `advanced`                                                                 |
+| `references`      | `string` |                                                                                                          |
+| `owner`           | `string` | _[user document id of the owner](#usersuid)_                                                             |
 | `speakers`        | `object` | `{ [user-id]: bool, ... }` with _[user document id](#usersuid)_ of speakers to `true`                    |
 | `submissions`     | `object` | `{ [event-id]: <object>, ... }` with _[event document id](#eventsuid)_ submited to `talk state in event` |
 | `updateTimestamp` | `Date`   | update date                                                                                              |
@@ -56,7 +60,7 @@
 
 ### `/events/{id}/proposals/{id}`
 
-> collection of proposals of the event <br /> > `/proposals/{id}` is the [talk id](#talksid)
+> collection of proposals of the event <br /> `/proposals/{id}` is the [talk id](#talksid)
 
 | name                              | type     | description                                     |
 | --------------------------------- | -------- | ----------------------------------------------- |
